@@ -1,0 +1,16 @@
+{
+  "build": "cs54-0366aa",
+  "stack": [
+    "csharp",
+    "go",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 572,
+  "rev": "dxwj-09bd"
+}
+# t3gsbp
