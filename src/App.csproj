@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>standoff-2-external</AssemblyName>
+  </PropertyGroup>
+</Project>
+# zy8c-bd39
+# zhedqp
